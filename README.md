@@ -9,24 +9,56 @@
 <br />
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/khawajaibrahimsalim1/">
-    <img src="https://img.shields.io/badge/LinkedIn-khawajaibrahimsalim1-0F172A?style=flat-square&labelColor=0A66C2" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://x.com/ibrahimsalim_1">
-    <img src="https://img.shields.io/badge/X-@ibrahimsalim__1-0F172A?style=flat-square&logo=x&logoColor=FFFFFF&labelColor=1E293B" alt="X" />
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/khawajaibrahimsalim1/">
-    <img src="https://img.shields.io/badge/Instagram-khawajaibrahimsalim1-0F172A?style=flat-square&logo=instagram&logoColor=FFFFFF&labelColor=1E293B" alt="Instagram" />
-  </a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-0F172A?style=flat-square&labelColor=1E293B" alt="Lahore, Pakistan" />
+  <a href="https://coventisai.com"><img src="https://img.shields.io/badge/Coventis%20AI-coventisai.com-0F172A?style=flat-square&labelColor=0284C7" alt="Coventis AI" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/khawajaibrahimsalim1/"><img src="https://img.shields.io/badge/LinkedIn-khawajaibrahimsalim1-0F172A?style=flat-square&labelColor=0A66C2" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://x.com/ibrahimsalim_1"><img src="https://img.shields.io/badge/X-@ibrahimsalim__1-0F172A?style=flat-square&logo=x&logoColor=FFFFFF&labelColor=1E293B" alt="X" /></a>&nbsp;
+  <a href="https://www.instagram.com/khawajaibrahimsalim1/"><img src="https://img.shields.io/badge/Instagram-khawajaibrahimsalim1-0F172A?style=flat-square&logo=instagram&logoColor=FFFFFF&labelColor=1E293B" alt="Instagram" /></a>
 </div>
 
 <br />
 
-I'm an **AI Engineer** focused on shipping production-grade **AI products**, **SaaS applications**, **agentic systems**, and **intelligent workflow automation**. My work bridges applied machine learning and practical product engineering — from fine-tuning open-weight LLMs and building transparent RAG pipelines from first principles to orchestrating reliable multi-step AI workflows.
+I'm an **AI Engineer** building production-grade **AI products**, **SaaS platforms**, **agentic systems**, and **intelligent workflow automation** — currently building [**Coventis AI**](https://coventisai.com). My work spans from fine-tuning open-weight LLMs and architecting transparent retrieval pipelines to shipping verifiable, enterprise-ready AI applications.
+
+---
+
+### Flagship & Private Builds
+
+> *Source code for commercial and proprietary products is kept private. High-level product architecture and live links are highlighted below.*
+
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <strong><a href="https://coventisai.com">Coventis AI</a></strong> &nbsp;
+      <img src="https://img.shields.io/badge/Live%20SaaS-059669?style=flat-square" alt="Live SaaS" />
+      <img src="https://img.shields.io/badge/Private%20Repo-1E293B?style=flat-square" alt="Private Repo" />
+      <br />
+      <sub><strong>Enterprise Legal AI &amp; Deterministic Contract Intelligence</strong> · <a href="https://coventisai.com">coventisai.com</a></sub>
+      <br /><br />
+      Contract intelligence platform engineered for transactional teams, law firms, and in-house counsel to review full agreements (up to 100 pages) against custom negotiation playbooks with zero black-box guesswork:
+      <ul>
+        <li><strong>Verifiable Verbatim Citations (<code>[P-####]</code>):</strong> Links every risk finding and clause insight directly back to exact passages and page numbers in the source agreement.</li>
+        <li><strong>Adversarial Verification Loops:</strong> Cross-checks AI findings against the full contract and firm standards for high-precision, human-in-the-loop legal review.</li>
+        <li><strong>Enterprise Governance &amp; Isolation:</strong> Multi-seat RBAC workspaces, document version-hash audit histories, client-ready Word/PDF memos, and zero-training commercial API isolation.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>CareerPilot AI</strong> &nbsp;
+      <img src="https://img.shields.io/badge/Active%20Build-0284C7?style=flat-square" alt="Active Build" />
+      <img src="https://img.shields.io/badge/Private%20Repo-1E293B?style=flat-square" alt="Private Repo" />
+      <br /><br />
+      Agentic AI career assistant and intelligent workflow automation platform built to streamline personalized job-search workflows, tailoring, and decision support.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Custom Agentic &amp; SaaS Systems</strong> &nbsp;
+      <img src="https://img.shields.io/badge/Production-4F46E5?style=flat-square" alt="Production" />
+      <img src="https://img.shields.io/badge/Private%20Repos-1E293B?style=flat-square" alt="Private Repos" />
+      <br /><br />
+      End-to-end AI automation pipelines, document intelligence engines, and multi-step tool-calling agents engineered for reliability, auditability, and low latency.
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -40,13 +72,13 @@ I'm an **AI Engineer** focused on shipping production-grade **AI products**, **S
     </td>
     <td width="50%" valign="top">
       <strong>RAG &amp; Retrieval Engineering</strong><br />
-      Designing transparent, low-abstraction retrieval pipelines with semantic embeddings, conversational memory, and grounded source attribution.
+      Designing transparent, low-abstraction retrieval pipelines with semantic embeddings, conversational memory, and grounded verbatim source attribution.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong>Agentic AI &amp; Workflow Automation</strong><br />
-      Building autonomous multi-step AI systems and end-to-end SaaS tools engineered for reliability, latency, and real-world business workflows.
+      Building autonomous multi-step AI systems, adversarial verification pipelines, and end-to-end SaaS products engineered for production reliability.
     </td>
     <td width="50%" valign="top">
       <strong>Systems &amp; Real-Time Roots</strong><br />
@@ -57,7 +89,7 @@ I'm an **AI Engineer** focused on shipping production-grade **AI products**, **S
 
 ---
 
-### Selected Public Work
+### Open-Source & Public Work
 
 | Project | Overview | Stack |
 | :--- | :--- | :--- |
@@ -89,6 +121,7 @@ I'm an **AI Engineer** focused on shipping production-grade **AI products**, **S
       <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
       <img src="https://img.shields.io/badge/PyTorch-0F172A?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
       <img src="https://img.shields.io/badge/Hugging%20Face-0F172A?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
+      <img src="https://img.shields.io/badge/OpenAI%20API-0F172A?style=flat-square" alt="OpenAI API" />
       <img src="https://img.shields.io/badge/Google%20Gemini-0F172A?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Google Gemini" />
       <img src="https://img.shields.io/badge/LoRA%20%2F%20PEFT-0F172A?style=flat-square" alt="LoRA / PEFT" />
       <img src="https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" />
@@ -119,5 +152,5 @@ I'm an **AI Engineer** focused on shipping production-grade **AI products**, **S
 ---
 
 <div align="center">
-  <sub>Building production AI systems from Lahore, Pakistan · Open to high-impact AI &amp; SaaS collaborations — connect on <a href="https://www.linkedin.com/in/khawajaibrahimsalim1/">LinkedIn</a> or <a href="https://x.com/ibrahimsalim_1">X</a>.</sub>
+  <sub>Building <a href="https://coventisai.com">Coventis AI</a> &amp; production AI systems from Lahore, Pakistan · Connect on <a href="https://www.linkedin.com/in/khawajaibrahimsalim1/">LinkedIn</a> or <a href="https://x.com/ibrahimsalim_1">X</a>.</sub>
 </div>
