@@ -17,6 +17,13 @@
 <a href="https://x.com/ibrahimsalim_1"><img src="https://img.shields.io/badge/%20-@IBRAHIMSALIM__1-161B22?style=for-the-badge&logo=x&logoColor=FFFFFF&labelColor=05070C" alt="X" /></a>&nbsp;
 <a href="https://www.instagram.com/khawajaibrahimsalim1/"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-161B22?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=05070C" alt="Instagram" /></a>
 
+<br /><br />
+
+<img src="https://img.shields.io/github/followers/KhawajaIbrahimsalim?style=flat-square&label=FOLLOWERS&color=0284C7&labelColor=05070C" alt="GitHub Followers" />&nbsp;
+<img src="https://img.shields.io/github/stars/KhawajaIbrahimsalim?affiliations=OWNER&style=flat-square&label=STARS&color=0284C7&labelColor=05070C" alt="Total Stars" />&nbsp;
+<img src="https://img.shields.io/badge/OPEN%20SOURCE-ACTIVE-238636?style=flat-square&logo=github&logoColor=FFFFFF&labelColor=05070C" alt="Open Source Active" />&nbsp;
+<img src="https://img.shields.io/badge/PRs-WELCOME-161B22?style=flat-square&logo=git&logoColor=7DD3FC&labelColor=05070C" alt="PRs Welcome" />
+
 </div>
 
 ---
@@ -168,10 +175,18 @@ flowchart TD
 
 ---
 
-### `03 //` LIVE TELEMETRY
+### `03 //` LIVE TELEMETRY &amp; OPEN-SOURCE METRICS
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=KhawajaIbrahimsalim&theme=darkhub&no-frame=false&no-bg=false&column=6&row=1&margin-w=8" /><source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=KhawajaIbrahimsalim&theme=flat&no-frame=false&no-bg=false&column=6&row=1&margin-w=8" /><img src="https://github-profile-trophy.vercel.app/?username=KhawajaIbrahimsalim&theme=darkhub&no-frame=false&no-bg=false&column=6&row=1&margin-w=8" width="100%" alt="GitHub Open-Source Trophies" /></picture>
+</p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=KhawajaIbrahimsalim&theme=github-dark-blue&background=05070C&border=262C36&border_radius=4&ring=FFFFFF&fire=7DD3FC&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=7DD3FC&sideLabels=94A3B8&dates=667080" /><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=KhawajaIbrahimsalim&theme=default&border_radius=4" /><img src="https://streak-stats.demolab.com?user=KhawajaIbrahimsalim&theme=github-dark-blue&background=05070C&border=262C36&border_radius=4&ring=FFFFFF&fire=7DD3FC&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=7DD3FC&sideLabels=94A3B8&dates=667080" width="58.8%" alt="GitHub Streak" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KhawajaIbrahimsalim&theme=github_dark" /><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KhawajaIbrahimsalim&theme=default" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KhawajaIbrahimsalim&theme=github_dark" width="39.5%" alt="GitHub Stats" /></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KhawajaIbrahimsalim&theme=github_dark" /><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KhawajaIbrahimsalim&theme=default" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KhawajaIbrahimsalim&theme=github_dark" width="49%" alt="Repos per Language" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KhawajaIbrahimsalim&theme=github_dark&utcOffset=5" /><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KhawajaIbrahimsalim&theme=default&utcOffset=5" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KhawajaIbrahimsalim&theme=github_dark&utcOffset=5" width="49%" alt="Commit Telemetry UTC+5" /></picture>
 </p>
 
 <div align="center">
