@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 210" width="100%" role="img" aria-label="CareerPilot AI — Agentic career assistant automating">
+  <defs>
+    <linearGradient id="card-careerpilot-light-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+    </linearGradient>
+    <radialGradient id="card-careerpilot-light-glow" cx="88%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="card-careerpilot-light-clip">
+      <rect x="1" y="1" width="486" height="208" rx="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace; }
+
+    @keyframes dashMove { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+    @keyframes barGlow { 0%, 100% { opacity: 0.78; } 50% { opacity: 1; } }
+    .dash-anim { stroke-dasharray: 4 4; animation: dashMove 1.6s linear infinite; }
+    .pulse-bar { animation: barGlow 2.8s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#card-careerpilot-light-clip)">
+    <rect x="1" y="1" width="486" height="208" rx="16" fill="url(#card-careerpilot-light-bg)" />
+    <rect x="1" y="1" width="486" height="208" fill="url(#card-careerpilot-light-glow)" />
+    <rect x="28" y="1" width="130" height="2.5" fill="#4F46E5" fill-opacity="0.85" />
+
+    <!-- Top Badge + Action Hint -->
+    <rect x="28" y="22" width="158" height="23" rx="11.5" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1" />
+    <text x="107" y="37" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.7" fill="#4F46E5">ACTIVE BUILD · PRIVATE</text>
+
+    <text x="460" y="37" text-anchor="end" class="mono" font-size="10" font-weight="600" fill="#64748B">SAAS / AGENTS</text>
+
+    <!-- Title & 2-Line Description -->
+    <text x="28" y="76" class="sans" font-size="20" font-weight="700" letter-spacing="-0.3" fill="#0F172A">CareerPilot AI</text>
+    <text x="28" y="102" class="sans" font-size="12" fill="#475569">Agentic career assistant automating</text>
+    <text x="28" y="120" class="sans" font-size="12" fill="#475569">role matching, tailoring &amp; workflows.</text>
+
+    <!-- Right-side Custom Mini Data Graphic -->
+    <g>
+      
+      <rect x="316" y="54" width="144" height="78" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+      <text x="328" y="72" class="mono" font-size="8.5" font-weight="700" fill="#64748B">WORKFLOW GRAPH</text>
+      <path d="M 358 100 L 382 100 M 412 100 L 430 100" fill="none" stroke="#4F46E5" stroke-width="1.5" class="dash-anim" />
+      <rect x="326" y="88" width="32" height="24" rx="5" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1" />
+      <text x="342" y="103" text-anchor="middle" class="mono" font-size="8" fill="#334155">CV</text>
+      <rect x="378" y="85" width="36" height="30" rx="6" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.2" class="pulse-bar" />
+      <text x="396" y="103" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#4F46E5">AI</text>
+      <rect x="428" y="88" width="24" height="24" rx="5" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1" />
+      <text x="440" y="103" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#059669">&#10003;</text>
+    
+    </g>
+
+    <!-- Subtle hairline above stack chips -->
+    <line x1="28" y1="146" x2="460" y2="146" stroke="#CBD5E1" stroke-width="1" stroke-opacity="0.7" />
+
+    <!-- Tech Stack Chips -->
+    <g>
+      <rect x="28" y="164" width="92" height="24" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+      <text x="74" y="180" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#334155">Agentic AI</text>
+      <rect x="128" y="164" width="92" height="24" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+      <text x="174" y="180" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#334155">Automation</text>
+      <rect x="228" y="164" width="54" height="24" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+      <text x="255" y="180" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#334155">SaaS</text>
+      <rect x="290" y="164" width="70.4" height="24" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+      <text x="325.2" y="180" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#334155">Private</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="486" height="208" rx="16" fill="none" stroke="#CBD5E1" stroke-width="1.2" />
+</svg>
