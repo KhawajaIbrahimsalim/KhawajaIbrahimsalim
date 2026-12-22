@@ -1,64 +1,30 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Khawaja Ibrahim Salim — AI Engineer building Coventis AI, agentic systems, and production SaaS" src="./assets/hero-dark.svg" width="100%" />
-  </picture>
-</div>
+### Khawaja Ibrahim Salim
 
-<p align="center">
-  <a href="https://coventisai.com"><img src="https://img.shields.io/badge/COVENTIS%20AI-LIVE%20SAAS-0284C7?style=for-the-badge&labelColor=0F172A" alt="Coventis AI" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/khawajaibrahimsalim1/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&labelColor=0F172A" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://x.com/ibrahimsalim_1"><img src="https://img.shields.io/badge/%20-@IBRAHIMSALIM__1-1E293B?style=for-the-badge&logo=x&logoColor=FFFFFF&labelColor=0F172A" alt="X" /></a>&nbsp;
-  <a href="https://www.instagram.com/khawajaibrahimsalim1/"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-1E293B?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=0F172A" alt="Instagram" /></a>
-</p>
+I'm an AI engineer in Lahore, Pakistan, building practical AI products, agent workflows, and SaaS tools. Most of my day-to-day work is in Python: fine-tuning open-weight models, building retrieval pipelines from scratch, and turning LLM prototypes into software people actually use.
 
-<br />
+[Coventis AI](https://coventisai.com) · [LinkedIn](https://www.linkedin.com/in/khawajaibrahimsalim1/) · [X](https://x.com/ibrahimsalim_1) · [Instagram](https://www.instagram.com/khawajaibrahimsalim1/)
 
-### Flagship Product
+---
 
-<div align="center">
-  <a href="https://coventisai.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coventis-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/coventis-light.svg" /><img alt="Coventis AI — Enterprise Legal AI & Deterministic Contract Intelligence" src="./assets/coventis-dark.svg" width="100%" /></picture></a>
-</div>
+#### What I'm working on
 
-<br />
+- **[Coventis AI](https://coventisai.com)** *(private repo)*: Contract review platform for legal teams. Indexes full agreements (up to 100 pages), checks clauses against custom firm playbooks, and ties every finding back to the exact passage and page number.
+- **CareerPilot AI** *(private repo)*: An AI assistant I'm building to automate job-search tailoring and career workflows.
 
-### Featured Builds & Open Source
+#### Public projects
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-careerpilot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-careerpilot-light.svg" /><img alt="CareerPilot AI — Agentic career assistant (Private Active Build)" src="./assets/card-careerpilot-dark.svg" width="48.8%" /></picture>&nbsp;<a href="https://github.com/KhawajaIbrahimsalim/finance-llm-finetune"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-finance-llm-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-finance-llm-light.svg" /><img alt="Finance LLM Finetune — LoRA/PEFT Phi-4-mini financial analyst" src="./assets/card-finance-llm-dark.svg" width="48.8%" /></picture></a>
-</p>
+- **[finance-llm-finetune](https://github.com/KhawajaIbrahimsalim/finance-llm-finetune)**: LoRA fine-tuning of `Phi-4-mini` for financial analysis using PyTorch, Hugging Face PEFT/TRL, and a local Gradio UI.
+- **[pdf-qna-rag](https://github.com/KhawajaIbrahimsalim/pdf-qna-rag)**: PDF question-answering app built without RAG frameworks. Uses PyMuPDF, Google Gemini embeddings, NumPy cosine search, conversation memory, and source citations in Streamlit.
+- **[Fake-And-Factual-News-Categorization](https://github.com/KhawajaIbrahimsalim/Fake-And-Factual-News-Categorization)**: Classical NLP comparison (`scikit-learn`, `NLTK`) classifying fake vs. factual news, with a Streamlit interface.
 
-<p align="center">
-  <a href="https://github.com/KhawajaIbrahimsalim/pdf-qna-rag"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-pdf-rag-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-pdf-rag-light.svg" /><img alt="PDF Q&A RAG Engine — Zero-framework Gemini RAG pipeline" src="./assets/card-pdf-rag-dark.svg" width="48.8%" /></picture></a>&nbsp;<a href="https://github.com/KhawajaIbrahimsalim/Fake-And-Factual-News-Categorization"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-news-nlp-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-news-nlp-light.svg" /><img alt="News Veracity Benchmark — Comparative ML classification app" src="./assets/card-news-nlp-dark.svg" width="48.8%" /></picture></a>
-</p>
+Before focusing on AI, I built games and interactive systems in Unity and C#, including my final year project ([Gear-Up-Assassin_Attire-Of-Shadows](https://github.com/KhawajaIbrahimsalim/Gear-Up-Assassin_Attire-Of-Shadows)), an RTS mechanics showcase ([WarOfLegend-RTS-Showcase](https://github.com/KhawajaIbrahimsalim/WarOfLegend-RTS-Showcase)), and freelance work ([Clue-Chronicles](https://github.com/KhawajaIbrahimsalim/Clue-Chronicles)).
 
-<details>
-<summary><strong>Earlier Engineering Roots — Unity, C# &amp; Real-Time Systems</strong></summary>
+#### Tools I use
 
-| Project | Overview | Stack |
-| :--- | :--- | :--- |
-| [**`Gear-Up-Assassin_Attire-Of-Shadows`**](https://github.com/KhawajaIbrahimsalim/Gear-Up-Assassin_Attire-Of-Shadows) | Final Year Project — 3D stealth action game with custom shaders and modular gameplay systems. | `Unity` `C#` `HLSL` `ShaderLab` |
-| [**`WarOfLegend-RTS-Showcase`**](https://github.com/KhawajaIbrahimsalim/WarOfLegend-RTS-Showcase) | Real-time strategy mechanics and unit-control showcase inspired by classic RTS architecture. | `Unity` `C#` |
-| [**`Clue-Chronicles`**](https://github.com/KhawajaIbrahimsalim/Clue-Chronicles) | Freelance interactive game build delivered end-to-end in Unity and C#. | `Unity` `C#` |
-| [**`Json-Local-Authentication-System-in-Unity`**](https://github.com/KhawajaIbrahimsalim/Json-Local-Authentication-System-in-Unity) | Lightweight local JSON-based user authentication module built for Unity projects. | `Unity` `C#` `JSON` |
+- **AI & ML:** Python, PyTorch, Hugging Face (`transformers`, `peft`, `trl`), OpenAI & Gemini APIs, scikit-learn, NLTK
+- **Apps & Data:** Streamlit, Gradio, NumPy, Pandas, PyMuPDF, Jupyter
+- **Earlier background:** C#, Unity, HLSL / ShaderLab, Git
 
-</details>
+---
 
-<br />
-
-### Architecture & Core Stack
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-    <img alt="Core Stack — AI and LLM Engineering, Agentic and Data Apps, Systems and Roots" src="./assets/stack-dark.svg" width="100%" />
-  </picture>
-</div>
-
-<br />
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/khawajaibrahimsalim1/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" /><img alt="Let's build production AI that actually ships — Khawaja Ibrahim Salim" src="./assets/footer-dark.svg" width="100%" /></picture></a>
-</div>
+Always happy to chat about applied AI, retrieval systems, or SaaS builds. Reach out on [LinkedIn](https://www.linkedin.com/in/khawajaibrahimsalim1/) or [X](https://x.com/ibrahimsalim_1).
