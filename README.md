@@ -145,6 +145,14 @@ flowchart TD
 <br /><br />
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KhawajaIbrahimsalim/KhawajaIbrahimsalim/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KhawajaIbrahimsalim/KhawajaIbrahimsalim/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/KhawajaIbrahimsalim/KhawajaIbrahimsalim/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub Contribution Snake" />
+</picture>
+
+<br /><br />
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB%2C50:161B22%2C100:0D1117&height=100&section=footer" />
   <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF%2C50:1F6FEB%2C100:0969DA&height=100&section=footer" />
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,50:161B22,100:0D1117&height=100&section=footer" width="100%" alt="Footer Wave" />
