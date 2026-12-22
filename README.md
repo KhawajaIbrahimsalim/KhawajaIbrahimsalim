@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://coventisai.com"><img src="https://img.shields.io/badge/COVENTIS%20AI-LIVE%20SAAS-0284C7?style=for-the-badge&labelColor=0F172A" alt="Coventis AI" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/khawajaibrahimsalim1/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&labelColor=0F172A" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://x.com/ibrahimsalim_1"><img src="https://img.shields.io/badge/X-@IBRAHIMSALIM__1-1E293B?style=for-the-badge&logo=x&logoColor=FFFFFF&labelColor=0F172A" alt="X" /></a>&nbsp;
+  <a href="https://x.com/ibrahimsalim_1"><img src="https://img.shields.io/badge/%20-@IBRAHIMSALIM__1-1E293B?style=for-the-badge&logo=x&logoColor=FFFFFF&labelColor=0F172A" alt="X" /></a>&nbsp;
   <a href="https://www.instagram.com/khawajaibrahimsalim1/"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-1E293B?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=0F172A" alt="Instagram" /></a>
 </p>
 
@@ -18,11 +18,7 @@
 ### Flagship Product
 
 <div align="center">
-  <a href="https://coventisai.com"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/coventis-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/coventis-light.svg" />
-    <img alt="Coventis AI — Enterprise Legal AI & Deterministic Contract Intelligence" src="./assets/coventis-dark.svg" width="100%" />
-  </picture></a>
+  <a href="https://coventisai.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coventis-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/coventis-light.svg" /><img alt="Coventis AI — Enterprise Legal AI & Deterministic Contract Intelligence" src="./assets/coventis-dark.svg" width="100%" /></picture></a>
 </div>
 
 <br />
@@ -30,34 +26,15 @@
 ### Featured Builds & Open Source
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-careerpilot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-careerpilot-light.svg" />
-    <img alt="CareerPilot AI — Agentic career assistant (Private Active Build)" src="./assets/card-careerpilot-dark.svg" width="48.8%" />
-  </picture>&nbsp;
-  <a href="https://github.com/KhawajaIbrahimsalim/finance-llm-finetune"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-finance-llm-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-finance-llm-light.svg" />
-    <img alt="Finance LLM Finetune — LoRA/PEFT Phi-4-mini financial analyst" src="./assets/card-finance-llm-dark.svg" width="48.8%" />
-  </picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-careerpilot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-careerpilot-light.svg" /><img alt="CareerPilot AI — Agentic career assistant (Private Active Build)" src="./assets/card-careerpilot-dark.svg" width="48.8%" /></picture>&nbsp;<a href="https://github.com/KhawajaIbrahimsalim/finance-llm-finetune"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-finance-llm-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-finance-llm-light.svg" /><img alt="Finance LLM Finetune — LoRA/PEFT Phi-4-mini financial analyst" src="./assets/card-finance-llm-dark.svg" width="48.8%" /></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/KhawajaIbrahimsalim/pdf-qna-rag"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-pdf-rag-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-pdf-rag-light.svg" />
-    <img alt="PDF Q&A RAG Engine — Zero-framework Gemini RAG pipeline" src="./assets/card-pdf-rag-dark.svg" width="48.8%" />
-  </picture></a>&nbsp;
-  <a href="https://github.com/KhawajaIbrahimsalim/Fake-And-Factual-News-Categorization"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-news-nlp-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-news-nlp-light.svg" />
-    <img alt="News Veracity Benchmark — Comparative ML classification app" src="./assets/card-news-nlp-dark.svg" width="48.8%" />
-  </picture></a>
+  <a href="https://github.com/KhawajaIbrahimsalim/pdf-qna-rag"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-pdf-rag-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-pdf-rag-light.svg" /><img alt="PDF Q&A RAG Engine — Zero-framework Gemini RAG pipeline" src="./assets/card-pdf-rag-dark.svg" width="48.8%" /></picture></a>&nbsp;<a href="https://github.com/KhawajaIbrahimsalim/Fake-And-Factual-News-Categorization"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-news-nlp-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-news-nlp-light.svg" /><img alt="News Veracity Benchmark — Comparative ML classification app" src="./assets/card-news-nlp-dark.svg" width="48.8%" /></picture></a>
 </p>
 
 <details>
-<summary><sub><strong>▸ Earlier Engineering Roots — Unity, C# &amp; Real-Time Systems</strong></sub></summary>
-<br />
+<summary><strong>Earlier Engineering Roots — Unity, C# &amp; Real-Time Systems</strong></summary>
 
 | Project | Overview | Stack |
 | :--- | :--- | :--- |
@@ -83,9 +60,5 @@
 <br />
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/khawajaibrahimsalim1/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-    <img alt="Let's build production AI that actually ships — Khawaja Ibrahim Salim" src="./assets/footer-dark.svg" width="100%" />
-  </picture></a>
+  <a href="https://www.linkedin.com/in/khawajaibrahimsalim1/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" /><img alt="Let's build production AI that actually ships — Khawaja Ibrahim Salim" src="./assets/footer-dark.svg" width="100%" /></picture></a>
 </div>
