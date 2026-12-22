@@ -178,10 +178,6 @@ flowchart TD
 ### `03 //` LIVE TELEMETRY &amp; OPEN-SOURCE METRICS
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=KhawajaIbrahimsalim&theme=darkhub&no-frame=false&no-bg=false&column=6&row=1&margin-w=8" /><source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=KhawajaIbrahimsalim&theme=flat&no-frame=false&no-bg=false&column=6&row=1&margin-w=8" /><img src="https://github-profile-trophy.vercel.app/?username=KhawajaIbrahimsalim&theme=darkhub&no-frame=false&no-bg=false&column=6&row=1&margin-w=8" width="100%" alt="GitHub Open-Source Trophies" /></picture>
-</p>
-
-<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=KhawajaIbrahimsalim&theme=github-dark-blue&background=05070C&border=262C36&border_radius=4&ring=FFFFFF&fire=7DD3FC&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=7DD3FC&sideLabels=94A3B8&dates=667080" /><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=KhawajaIbrahimsalim&theme=default&border_radius=4" /><img src="https://streak-stats.demolab.com?user=KhawajaIbrahimsalim&theme=github-dark-blue&background=05070C&border=262C36&border_radius=4&ring=FFFFFF&fire=7DD3FC&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=7DD3FC&sideLabels=94A3B8&dates=667080" width="58.8%" alt="GitHub Streak" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KhawajaIbrahimsalim&theme=github_dark" /><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KhawajaIbrahimsalim&theme=default" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KhawajaIbrahimsalim&theme=github_dark" width="39.5%" alt="GitHub Stats" /></picture>
 </p>
 
