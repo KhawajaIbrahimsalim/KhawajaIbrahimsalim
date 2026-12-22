@@ -3,34 +3,94 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hud-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hud-light.svg" />
-  <img src="./assets/hud-dark.svg" width="100%" alt="Khawaja Ibrahim Salim — AI Systems Architect & Builder of Coventis AI" />
+  <img src="./assets/hud-dark.svg" width="100%" alt="Khawaja Ibrahim Salim — AI Systems Architect building Coventis AI" />
 </picture>
 
-<a href="https://coventisai.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=780&height=32&lines=Shipping+Coventis+AI+%E2%80%94+Deterministic+Legal+Contract+Intelligence;Fine-Tuning+Open-Weight+LLMs+%26+First-Principles+RAG+Engines;Architecting+Autonomous+Agent+Workflows+%26+Production+SaaS" alt="Typing animation" /></a>
+<br />
 
-<p align="center">
-  <a href="https://coventisai.com"><img src="https://img.shields.io/badge/COVENTIS%20AI-coventisai.com-0284C7?style=for-the-badge&labelColor=0D1117" alt="Coventis AI" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/khawajaibrahimsalim1/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&labelColor=0D1117" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://x.com/ibrahimsalim_1"><img src="https://img.shields.io/badge/%20-@ibrahimsalim__1-161B22?style=for-the-badge&logo=x&logoColor=FFFFFF&labelColor=0D1117" alt="X" /></a>&nbsp;
-  <a href="https://www.instagram.com/khawajaibrahimsalim1/"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-161B22?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=0D1117" alt="Instagram" /></a>
-</p>
+<a href="https://coventisai.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=E2E8F0&center=true&vCenter=true&width=780&height=28&lines=MISSION+%2F%2F+COVENTIS+AI+%E2%80%94+DETERMINISTIC+LEGAL+CONTRACT+INTELLIGENCE;SYSTEMS+%2F%2F+DOMAIN-ADAPTED+LLMS+%26+FIRST-PRINCIPLES+RAG+PIPELINES;RUNTIME+%2F%2F+AUTONOMOUS+AGENT+WORKFLOWS+%26+PRODUCTION+AI+SAAS" alt="Mission telemetry typing animation" /></a>
+
+<br />
+
+<a href="https://coventisai.com"><img src="https://img.shields.io/badge/COVENTIS%20AI-COVENTISAI.COM-0284C7?style=for-the-badge&labelColor=05070C" alt="Coventis AI" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/khawajaibrahimsalim1/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-161B22?style=for-the-badge&labelColor=05070C" alt="LinkedIn" /></a>&nbsp;
+<a href="https://x.com/ibrahimsalim_1"><img src="https://img.shields.io/badge/%20-@IBRAHIMSALIM__1-161B22?style=for-the-badge&logo=x&logoColor=FFFFFF&labelColor=05070C" alt="X" /></a>&nbsp;
+<a href="https://www.instagram.com/khawajaibrahimsalim1/"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-161B22?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=05070C" alt="Instagram" /></a>
 
 </div>
 
 ---
 
-### Shipped Systems & Architecture
+### `01 //` MISSIONS &amp; SHIPPED SYSTEMS
 
-| System | Scope & Architecture | Core Stack |
-| :--- | :--- | :--- |
-| [**Coventis AI**](https://coventisai.com)<br>![Live SaaS](https://img.shields.io/badge/Live%20SaaS-238636?style=flat-square) ![Private](https://img.shields.io/badge/Private-21262D?style=flat-square) | **Enterprise Legal AI & Contract Intelligence.** Full-agreement review (up to 100 pages) against custom playbooks, verbatim `[P-####]` passage grounding, adversarial verification loops, multi-seat RBAC, SHA-256 audit trails, Word/PDF deliverables, and zero-training API isolation. | `Python` `OpenAI API` `RAG` `Adversarial Eval` `SaaS` |
-| **CareerPilot AI**<br>![Active Build](https://img.shields.io/badge/Active%20Build-0284C7?style=flat-square) ![Private](https://img.shields.io/badge/Private-21262D?style=flat-square) | **Autonomous Career Workflow Agent.** Multi-step agentic system automating role analysis, candidate tailoring, and personalized job-search execution. | `Python` `Agentic AI` `Workflow Automation` `SaaS` |
-| [**`finance-llm-finetune`**](https://github.com/KhawajaIbrahimsalim/finance-llm-finetune)<br>![Stars](https://img.shields.io/github/stars/KhawajaIbrahimsalim/finance-llm-finetune?style=flat-square&color=1F6FEB&labelColor=161B22) ![Updated](https://img.shields.io/github/last-commit/KhawajaIbrahimsalim/finance-llm-finetune?style=flat-square&label=updated&color=238636&labelColor=161B22) | Domain-adapted financial analyst LLM via LoRA/PEFT fine-tuning on `Phi-4-mini`, served through a local Gradio interface. | `PyTorch` `Transformers` `PEFT` `TRL` `Gradio` |
-| [**`pdf-qna-rag`**](https://github.com/KhawajaIbrahimsalim/pdf-qna-rag)<br>![Stars](https://img.shields.io/github/stars/KhawajaIbrahimsalim/pdf-qna-rag?style=flat-square&color=1F6FEB&labelColor=161B22) ![Updated](https://img.shields.io/github/last-commit/KhawajaIbrahimsalim/pdf-qna-rag?style=flat-square&label=updated&color=238636&labelColor=161B22) | First-principles RAG engine (zero frameworks) with Google Gemini embeddings, NumPy cosine search, memory, and source citations. | `Python` `Gemini API` `PyMuPDF` `NumPy` `Streamlit` |
-| [**`Fake-And-Factual-News-Categorization`**](https://github.com/KhawajaIbrahimsalim/Fake-And-Factual-News-Categorization)<br>![Stars](https://img.shields.io/github/stars/KhawajaIbrahimsalim/Fake-And-Factual-News-Categorization?style=flat-square&color=1F6FEB&labelColor=161B22) ![Updated](https://img.shields.io/github/last-commit/KhawajaIbrahimsalim/Fake-And-Factual-News-Categorization?style=flat-square&label=updated&color=238636&labelColor=161B22) | Comparative NLP classification benchmark and interactive Streamlit classifier evaluating ML models on news veracity. | `Python` `scikit-learn` `NLTK` `Streamlit` |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="27%" align="left">SYSTEM</th>
+      <th width="73%" align="left">ARCHITECTURE &amp; SCOPE</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top">
+        <strong><a href="https://coventisai.com">COVENTIS AI</a></strong><br /><br />
+        <img src="https://img.shields.io/badge/LIVE%20SAAS-238636?style=flat-square" alt="Live SaaS" />
+        <img src="https://img.shields.io/badge/PRIVATE-161B22?style=flat-square" alt="Private" />
+      </td>
+      <td valign="top">
+        <strong>Enterprise Legal AI &amp; Contract Intelligence.</strong> Reviews full agreements up to 100 pages against custom firm playbooks, grounds every risk finding in exact verbatim <code>[P-####]</code> passages and page numbers, runs adversarial verification checks, and ships with multi-seat RBAC, SHA-256 audit trails, Word/PDF deliverables, and zero-training commercial API isolation.<br /><br />
+        <sub><code>Python</code> &nbsp;·&nbsp; <code>OpenAI API</code> &nbsp;·&nbsp; <code>Verbatim RAG</code> &nbsp;·&nbsp; <code>Adversarial Verification</code> &nbsp;·&nbsp; <code>Enterprise SaaS</code></sub>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <strong>CAREERPILOT AI</strong><br /><br />
+        <img src="https://img.shields.io/badge/ACTIVE%20BUILD-0284C7?style=flat-square" alt="Active Build" />
+        <img src="https://img.shields.io/badge/PRIVATE-161B22?style=flat-square" alt="Private" />
+      </td>
+      <td valign="top">
+        <strong>Autonomous Career Workflow Agent.</strong> Multi-step agentic system automating role analysis, candidate tailoring, and personalized job-search execution in an end-to-end SaaS architecture.<br /><br />
+        <sub><code>Python</code> &nbsp;·&nbsp; <code>Agentic AI</code> &nbsp;·&nbsp; <code>Workflow Automation</code> &nbsp;·&nbsp; <code>SaaS</code></sub>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <strong><a href="https://github.com/KhawajaIbrahimsalim/finance-llm-finetune">FINANCE LLM</a></strong><br /><br />
+        <img src="https://img.shields.io/github/stars/KhawajaIbrahimsalim/finance-llm-finetune?style=flat-square&color=0284C7&labelColor=05070C" alt="Stars" />
+        <img src="https://img.shields.io/github/last-commit/KhawajaIbrahimsalim/finance-llm-finetune?style=flat-square&label=updated&color=161B22&labelColor=05070C" alt="Updated" />
+      </td>
+      <td valign="top">
+        <strong>Domain-Adapted Financial Analyst LLM.</strong> LoRA/PEFT fine-tuning of <code>Phi-4-mini</code> for specialized financial analysis, served locally with a Gradio inference interface.<br /><br />
+        <sub><code>PyTorch</code> &nbsp;·&nbsp; <code>Transformers</code> &nbsp;·&nbsp; <code>PEFT</code> &nbsp;·&nbsp; <code>TRL</code> &nbsp;·&nbsp; <code>Gradio</code></sub>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <strong><a href="https://github.com/KhawajaIbrahimsalim/pdf-qna-rag">PDF Q&amp;A RAG</a></strong><br /><br />
+        <img src="https://img.shields.io/github/stars/KhawajaIbrahimsalim/pdf-qna-rag?style=flat-square&color=0284C7&labelColor=05070C" alt="Stars" />
+        <img src="https://img.shields.io/github/last-commit/KhawajaIbrahimsalim/pdf-qna-rag?style=flat-square&label=updated&color=161B22&labelColor=05070C" alt="Updated" />
+      </td>
+      <td valign="top">
+        <strong>First-Principles RAG Retrieval Engine.</strong> Built from scratch without orchestration frameworks using Google Gemini embeddings, NumPy cosine search, conversation memory, and cited source excerpts.<br /><br />
+        <sub><code>Python</code> &nbsp;·&nbsp; <code>Google Gemini</code> &nbsp;·&nbsp; <code>PyMuPDF</code> &nbsp;·&nbsp; <code>NumPy</code> &nbsp;·&nbsp; <code>Streamlit</code></sub>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <strong><a href="https://github.com/KhawajaIbrahimsalim/Fake-And-Factual-News-Categorization">NEWS VERACITY</a></strong><br /><br />
+        <img src="https://img.shields.io/github/stars/KhawajaIbrahimsalim/Fake-And-Factual-News-Categorization?style=flat-square&color=0284C7&labelColor=05070C" alt="Stars" />
+        <img src="https://img.shields.io/github/last-commit/KhawajaIbrahimsalim/Fake-And-Factual-News-Categorization?style=flat-square&label=updated&color=161B22&labelColor=05070C" alt="Updated" />
+      </td>
+      <td valign="top">
+        <strong>NLP Classification Benchmark.</strong> Comparative evaluation of classical ML classifiers on fake vs. factual reporting, deployed with an interactive Streamlit web app.<br /><br />
+        <sub><code>Python</code> &nbsp;·&nbsp; <code>scikit-learn</code> &nbsp;·&nbsp; <code>NLTK</code> &nbsp;·&nbsp; <code>Pandas</code> &nbsp;·&nbsp; <code>Streamlit</code></sub>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <details>
-<summary><strong>Architecture Diagram — Coventis AI Verification Pipeline</strong></summary>
+<summary><strong>TRAJECTORY // Coventis AI Verification Architecture</strong></summary>
 
 ```mermaid
 flowchart TD
@@ -44,20 +104,45 @@ flowchart TD
 </details>
 
 <details>
-<summary><strong>Earlier Systems &amp; Real-Time Engineering (Unity / C# / HLSL)</strong></summary>
+<summary><strong>ARCHIVE // Earlier Real-Time Systems &amp; Unity Engineering</strong></summary>
 
-| Repository | Overview | Stack |
-| :--- | :--- | :--- |
-| [**`Gear-Up-Assassin_Attire-Of-Shadows`**](https://github.com/KhawajaIbrahimsalim/Gear-Up-Assassin_Attire-Of-Shadows) | Final Year Project — 3D stealth action game with custom shaders and modular gameplay architecture. | `Unity` `C#` `HLSL` `ShaderLab` |
-| [**`WarOfLegend-RTS-Showcase`**](https://github.com/KhawajaIbrahimsalim/WarOfLegend-RTS-Showcase) | Real-time strategy unit-control and mechanics showcase. | `Unity` `C#` |
-| [**`Clue-Chronicles`**](https://github.com/KhawajaIbrahimsalim/Clue-Chronicles) | Freelance interactive game build delivered end-to-end. | `Unity` `C#` |
-| [**`Json-Local-Authentication-System-in-Unity`**](https://github.com/KhawajaIbrahimsalim/Json-Local-Authentication-System-in-Unity) | Local JSON-based authentication module for Unity applications. | `Unity` `C#` `JSON` |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="34%" align="left">REPOSITORY</th>
+      <th width="46%" align="left">OVERVIEW</th>
+      <th width="20%" align="left">STACK</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top"><a href="https://github.com/KhawajaIbrahimsalim/Gear-Up-Assassin_Attire-Of-Shadows"><code>Gear-Up-Assassin</code></a></td>
+      <td valign="top">Final Year Project — 3D stealth action game with custom shaders and modular systems.</td>
+      <td valign="top"><code>Unity</code> <code>C#</code> <code>HLSL</code></td>
+    </tr>
+    <tr>
+      <td valign="top"><a href="https://github.com/KhawajaIbrahimsalim/WarOfLegend-RTS-Showcase"><code>WarOfLegend-RTS</code></a></td>
+      <td valign="top">Real-time strategy unit-control and mechanics showcase.</td>
+      <td valign="top"><code>Unity</code> <code>C#</code></td>
+    </tr>
+    <tr>
+      <td valign="top"><a href="https://github.com/KhawajaIbrahimsalim/Clue-Chronicles"><code>Clue-Chronicles</code></a></td>
+      <td valign="top">Freelance interactive game build delivered end-to-end.</td>
+      <td valign="top"><code>Unity</code> <code>C#</code></td>
+    </tr>
+    <tr>
+      <td valign="top"><a href="https://github.com/KhawajaIbrahimsalim/Json-Local-Authentication-System-in-Unity"><code>Unity-JSON-Auth</code></a></td>
+      <td valign="top">Local JSON-based authentication module for Unity applications.</td>
+      <td valign="top"><code>Unity</code> <code>C#</code> <code>JSON</code></td>
+    </tr>
+  </tbody>
+</table>
 
 </details>
 
 ---
 
-### Core Stack
+### `02 //` PROPULSION &amp; CORE STACK
 
 <div align="center">
 
@@ -69,42 +154,30 @@ flowchart TD
 
 <br /><br />
 
-<img src="https://img.shields.io/badge/Hugging%20Face-161B22?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/OpenAI%20API-161B22?style=flat-square" alt="OpenAI API" />
-<img src="https://img.shields.io/badge/Google%20Gemini-161B22?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Google Gemini" />
-<img src="https://img.shields.io/badge/LoRA%20%2F%20PEFT-161B22?style=flat-square" alt="LoRA / PEFT" />
-<img src="https://img.shields.io/badge/Streamlit-161B22?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
-<img src="https://img.shields.io/badge/Gradio-161B22?style=flat-square&logo=gradio&logoColor=F97316" alt="Gradio" />
-<img src="https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=4DABCF" alt="NumPy" />
-<img src="https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=FFFFFF" alt="Pandas" />
-<img src="https://img.shields.io/badge/Jupyter-161B22?style=flat-square&logo=jupyter&logoColor=F37626" alt="Jupyter" />
+<img src="https://img.shields.io/badge/HUGGING%20FACE-05070C?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/OPENAI%20API-05070C?style=flat-square" alt="OpenAI API" />
+<img src="https://img.shields.io/badge/GOOGLE%20GEMINI-05070C?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Google Gemini" />
+<img src="https://img.shields.io/badge/LORA%20%2F%20PEFT-05070C?style=flat-square" alt="LoRA / PEFT" />
+<img src="https://img.shields.io/badge/STREAMLIT-05070C?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
+<img src="https://img.shields.io/badge/GRADIO-05070C?style=flat-square&logo=gradio&logoColor=F97316" alt="Gradio" />
+<img src="https://img.shields.io/badge/NUMPY-05070C?style=flat-square&logo=numpy&logoColor=4DABCF" alt="NumPy" />
+<img src="https://img.shields.io/badge/PANDAS-05070C?style=flat-square&logo=pandas&logoColor=FFFFFF" alt="Pandas" />
+<img src="https://img.shields.io/badge/JUPYTER-05070C?style=flat-square&logo=jupyter&logoColor=F37626" alt="Jupyter" />
 
 </div>
 
 ---
 
-### Live Telemetry
+### `03 //` LIVE TELEMETRY
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=KhawajaIbrahimsalim&theme=github-dark-blue&background=05070C&border=262C36&border_radius=4&ring=FFFFFF&fire=7DD3FC&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=7DD3FC&sideLabels=94A3B8&dates=667080" /><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=KhawajaIbrahimsalim&theme=default&border_radius=4" /><img src="https://streak-stats.demolab.com?user=KhawajaIbrahimsalim&theme=github-dark-blue&background=05070C&border=262C36&border_radius=4&ring=FFFFFF&fire=7DD3FC&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=7DD3FC&sideLabels=94A3B8&dates=667080" width="58.8%" alt="GitHub Streak" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KhawajaIbrahimsalim&theme=github_dark" /><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KhawajaIbrahimsalim&theme=default" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KhawajaIbrahimsalim&theme=github_dark" width="39.5%" alt="GitHub Stats" /></picture>
+</p>
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=KhawajaIbrahimsalim&theme=github-dark-blue&border=30363D&border_radius=6&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=KhawajaIbrahimsalim&theme=default&border_radius=6" />
-  <img src="https://streak-stats.demolab.com?user=KhawajaIbrahimsalim&theme=github-dark-blue&border=30363D&border_radius=6&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" height="175" alt="GitHub Streak" />
-</picture>
-&nbsp;
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KhawajaIbrahimsalim&theme=github_dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KhawajaIbrahimsalim&theme=default" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KhawajaIbrahimsalim&theme=github_dark" height="175" alt="GitHub Stats" />
-</picture>
-
-<br /><br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KhawajaIbrahimsalim/KhawajaIbrahimsalim/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KhawajaIbrahimsalim/KhawajaIbrahimsalim/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/KhawajaIbrahimsalim/KhawajaIbrahimsalim/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub Contribution Snake" />
-</picture>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KhawajaIbrahimsalim/KhawajaIbrahimsalim/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KhawajaIbrahimsalim/KhawajaIbrahimsalim/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/KhawajaIbrahimsalim/KhawajaIbrahimsalim/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub Contribution Snake" />
+  </picture>
 </div>

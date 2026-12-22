@@ -1,41 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 276" width="100%" role="img" aria-label="Khawaja Ibrahim Salim — AI Systems Architect &amp; Builder of Coventis AI">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 284" width="100%" role="img" aria-label="Khawaja Ibrahim Salim — AI Systems Architect building Coventis AI">
   <defs>
-    <linearGradient id="hud-dark-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#05080F" />
-      <stop offset="55%" stop-color="#0A101D" />
-      <stop offset="100%" stop-color="#0D1117" />
+    <linearGradient id="spx-dark-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#000000" />
+      <stop offset="55%" stop-color="#05070C" />
+      <stop offset="100%" stop-color="#090D16" />
     </linearGradient>
-    <linearGradient id="hud-dark-name" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="100%" stop-color="#93C5FD" />
-    </linearGradient>
-    <linearGradient id="hud-dark-beam" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.85" />
-      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
-    </linearGradient>
-    <radialGradient id="hud-dark-coreglow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
-      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.10" />
+    <radialGradient id="spx-dark-horizon" cx="79%" cy="128%" r="58%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.26" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.07" />
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="hud-dark-radar" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    <linearGradient id="spx-dark-rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7" />
+      <stop offset="72%" stop-color="#7DD3FC" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
-    <pattern id="hud-dark-grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-opacity="0.45" stroke-width="0.7" />
-    </pattern>
-    <linearGradient id="hud-dark-gmask" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.15" />
-      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.55" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.9" />
+    <linearGradient id="spx-dark-sweep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
-    <mask id="hud-dark-mask">
-      <rect x="0" y="0" width="1000" height="276" fill="url(#hud-dark-gmask)" />
-    </mask>
-    <clipPath id="hud-dark-clip">
-      <rect x="1" y="1" width="998" height="274" rx="16" />
+    <clipPath id="spx-dark-clip">
+      <rect x="1" y="1" width="998" height="282" rx="6" />
     </clipPath>
   </defs>
 
@@ -43,168 +28,193 @@
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
 
-    @keyframes spinCW {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-    @keyframes spinCCW {
-      from { transform: rotate(360deg); }
-      to { transform: rotate(0deg); }
-    }
-    @keyframes pulseDot {
-      0% { transform: scale(1); opacity: 0.85; }
+    @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes trajectory { from { stroke-dashoffset: 80; } to { stroke-dashoffset: 0; } }
+    @keyframes livePulse {
+      0% { transform: scale(1); opacity: 0.9; }
       75% { transform: scale(2.6); opacity: 0; }
       100% { transform: scale(2.6); opacity: 0; }
     }
-    @keyframes orbitFlow {
-      from { stroke-dashoffset: 60; }
-      to { stroke-dashoffset: 0; }
-    }
-    @keyframes corePulse {
-      0%, 100% { opacity: 0.72; }
-      50% { opacity: 1; }
-    }
 
-    .rot-slow { transform-origin: 795px 138px; animation: spinCW 26s linear infinite; }
-    .rot-med  { transform-origin: 795px 138px; animation: spinCCW 16s linear infinite; }
-    .rot-fast { transform-origin: 795px 138px; animation: spinCW 9s linear infinite; }
-    .pulse    { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.4s cubic-bezier(0.2, 0.7, 0.3, 1) infinite; }
-    .stream   { stroke-dasharray: 6 14; animation: orbitFlow 2.2s linear infinite; }
-    .breath   { animation: corePulse 3.4s ease-in-out infinite; }
+    .rot-slow { transform-origin: 792px 142px; animation: spinCW 30s linear infinite; }
+    .rot-med  { transform-origin: 792px 142px; animation: spinCCW 18s linear infinite; }
+    .rot-scan { transform-origin: 792px 142px; animation: spinCW 10s linear infinite; }
+    .flow     { stroke-dasharray: 8 18; animation: trajectory 2.4s linear infinite; }
+    .pulse    { transform-box: fill-box; transform-origin: center; animation: livePulse 2.4s ease-out infinite; }
   </style>
 
-  <g clip-path="url(#hud-dark-clip)">
-    <!-- Deep Background & Subtle Architectural Grid -->
-    <rect x="1" y="1" width="998" height="274" rx="16" fill="url(#hud-dark-bg)" />
-    <rect x="1" y="1" width="998" height="274" fill="url(#hud-dark-grid)" mask="url(#hud-dark-mask)" />
+  <g clip-path="url(#spx-dark-clip)">
+    <!-- Pitch-black Space Canvas + Planetary Atmosphere Glow -->
+    <rect x="1" y="1" width="998" height="282" rx="6" fill="url(#spx-dark-bg)" />
+    <rect x="1" y="1" width="998" height="282" fill="url(#spx-dark-horizon)" />
+    <circle cx="612" cy="34" r="1.1" fill="#FFFFFF" fill-opacity="0.55" />
+    <circle cx="648" cy="62" r="0.9" fill="#FFFFFF" fill-opacity="0.35" />
+    <circle cx="705" cy="28" r="1.2" fill="#FFFFFF" fill-opacity="0.5" />
+    <circle cx="888" cy="36" r="1" fill="#FFFFFF" fill-opacity="0.45" />
+    <circle cx="934" cy="72" r="1.3" fill="#FFFFFF" fill-opacity="0.6" />
+    <circle cx="912" cy="204" r="0.9" fill="#FFFFFF" fill-opacity="0.4" />
+    <circle cx="640" cy="224" r="1.1" fill="#FFFFFF" fill-opacity="0.45" />
+    <circle cx="718" cy="250" r="0.8" fill="#FFFFFF" fill-opacity="0.3" />
+    <circle cx="546" cy="44" r="0.9" fill="#FFFFFF" fill-opacity="0.3" />
+    <circle cx="964" cy="134" r="1.1" fill="#FFFFFF" fill-opacity="0.5" />
+    <circle cx="666" cy="146" r="0.8" fill="#FFFFFF" fill-opacity="0.35" />
+    <circle cx="860" cy="246" r="1" fill="#FFFFFF" fill-opacity="0.4" />
+    <circle cx="584" cy="186" r="0.9" fill="#FFFFFF" fill-opacity="0.3" />
+    <circle cx="946" cy="178" r="0.8" fill="#FFFFFF" fill-opacity="0.35" />
+    <circle cx="760" cy="22" r="1" fill="#FFFFFF" fill-opacity="0.4" />
 
-    <!-- Ambient Core Light behind Orbital HUD -->
-    <circle cx="795" cy="138" r="165" fill="url(#hud-dark-coreglow)" class="breath" />
+    <!-- Subtle SpaceX Planetary Horizon Arc sweeping cleanly across bottom-right -->
+    <path d="M 480 284 Q 792 206 1060 284" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.2" />
+    <path d="M 480 284 Q 792 206 1060 284" fill="none" stroke="#7DD3FC" stroke-opacity="0.55" stroke-width="1.4" class="flow" />
 
-    <!-- Top Edge Laser Beam -->
-    <rect x="44" y="1" width="460" height="2.2" fill="url(#hud-dark-beam)" />
+    <!-- Sharp Minimal Corner Brackets (strictly 14px inset on all 4 corners) -->
+    <path d="M 14 26 L 14 14 L 26 14" fill="none" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="1.1" />
+    <path d="M 974 14 L 986 14 L 986 26" fill="none" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="1.1" />
+    <path d="M 14 258 L 14 270 L 26 270" fill="none" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="1.1" />
+    <path d="M 974 270 L 986 270 L 986 258" fill="none" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="1.1" />
 
-    <!-- Corner Precision Reticles -->
-    <path d="M 16 30 L 16 16 L 30 16" fill="none" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.4" />
-    <path d="M 970 16 L 984 16 L 984 30" fill="none" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.4" />
-    <path d="M 16 246 L 16 260 L 30 260" fill="none" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.4" />
-    <path d="M 970 260 L 984 260 L 984 246" fill="none" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.4" />
-
-    <!-- LEFT: Telemetry Identity Block -->
+    <!-- LEFT MISSION COLUMN: Strict x=40..580 (540px wide), vertical symmetry y=36..248 -->
     <g>
-      <!-- Live Beacon + Geolocation Coordinates -->
-      <circle cx="54" cy="46" r="4" fill="#3FB950" class="pulse" />
-      <circle cx="54" cy="46" r="3.5" fill="#3FB950" />
-      <text x="68" y="50" class="mono" font-size="11" font-weight="600" letter-spacing="1.2" fill="#3FB950">SYSTEMS ONLINE</text>
-      <text x="200" y="50" class="mono" font-size="10.5" fill="#64748B">31.5204° N · 74.3587° E · LAHORE</text>
+      <!-- Top Telemetry Line (y=40) -->
+      <circle cx="44" cy="39" r="3.8" fill="#3FB950" class="pulse" />
+      <circle cx="44" cy="39" r="3.0" fill="#3FB950" />
+      <text x="56" y="43" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#FFFFFF">MISSION ACTIVE</text>
+      <text x="198" y="43" class="mono" font-size="10" letter-spacing="0.8" fill="#667080">31.5204° N  74.3587° E  //  LAHORE</text>
 
-      <!-- Display Name -->
-      <text x="46" y="116" class="sans" font-size="42" font-weight="800" letter-spacing="-1.0" fill="url(#hud-dark-name)">Khawaja Ibrahim Salim</text>
+      <!-- Monumental SpaceX All-Caps Display Name (locked strictly inside x=40..580) -->
+      <text x="40" y="107" class="sans" font-size="34" font-weight="800" letter-spacing="1.8" fill="#FFFFFF">KHAWAJA IBRAHIM SALIM</text>
 
-      <!-- Authority Role Line -->
-      <text x="46" y="148" class="mono" font-size="13.5" font-weight="600" letter-spacing="0.4" fill="#38BDF8">AI SYSTEMS ARCHITECT  //  BUILDING COVENTIS AI</text>
+      <!-- Crisp Uppercase Role Subhead -->
+      <text x="40" y="138" class="mono" font-size="12.5" font-weight="600" letter-spacing="1.8" fill="#7DD3FC">AI SYSTEMS ARCHITECT  ·  COVENTIS AI</text>
 
-      <!-- Concise Technical Thesis -->
-      <text x="46" y="178" class="sans" font-size="14" fill="#94A3B8">Engineering domain-adapted LLMs, verbatim RAG pipelines &amp; autonomous SaaS.</text>
+      <!-- Clean Mission Statement -->
+      <text x="40" y="170" class="sans" font-size="14" font-weight="400" fill="#A1AAB8">Building deterministic legal AI, domain-adapted LLMs, and autonomous SaaS.</text>
 
-      <!-- Divider Beam -->
-      <line x1="46" y1="199" x2="578" y2="199" stroke="url(#hud-dark-beam)" stroke-width="1.2" />
+      <!-- Razor-thin Full-Column Divider Rule (strictly x=40..580, 540px) -->
+      <line x1="40" y1="196" x2="580" y2="196" stroke="url(#spx-dark-rule)" stroke-width="1" />
 
-      <!-- Compact Telemetry Readout Pills -->
-      <rect x="46" y="216" width="188" height="28" rx="6" fill="#0F172A" stroke="#1E3A5F" stroke-width="1" />
-      <text x="140" y="234" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#CBD5E1">FLAGSHIP · coventisai.com</text>
+      <!-- 3 Sharp SpaceX Telemetry Spec Blocks (174 + 9 + 174 + 9 + 174 = 540px -> exact x=40..580!) -->
+      <rect x="40" y="212" width="174" height="36" rx="2" fill="#080B12" stroke="#2A313D" stroke-width="1" />
+      <text x="52" y="226" class="mono" font-size="8.5" letter-spacing="1.2" fill="#667080">PRIMARY PAYLOAD</text>
+      <text x="52" y="241" class="mono" font-size="11" font-weight="600" fill="#FFFFFF">coventisai.com</text>
 
-      <rect x="244" y="216" width="188" height="28" rx="6" fill="#0F172A" stroke="#1E3A5F" stroke-width="1" />
-      <text x="338" y="234" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#CBD5E1">CORE · LoRA · RAG · Agents</text>
+      <rect x="223" y="212" width="174" height="36" rx="2" fill="#080B12" stroke="#2A313D" stroke-width="1" />
+      <text x="235" y="226" class="mono" font-size="8.5" letter-spacing="1.2" fill="#667080">CORE SYSTEMS</text>
+      <text x="235" y="241" class="mono" font-size="11" font-weight="600" fill="#FFFFFF">LLMs · RAG · Agents</text>
 
-      <rect x="442" y="216" width="160" height="28" rx="6" fill="#0F172A" stroke="#1E3A5F" stroke-width="1" />
-      <text x="522" y="234" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#38BDF8">636+ CONTRIBUTIONS</text>
+      <rect x="406" y="212" width="174" height="36" rx="2" fill="#080B12" stroke="#2A313D" stroke-width="1" />
+      <text x="418" y="226" class="mono" font-size="8.5" letter-spacing="1.2" fill="#667080">ANNUAL TELEMETRY</text>
+      <text x="418" y="241" class="mono" font-size="11" font-weight="600" fill="#7DD3FC">636+ COMMITS</text>
     </g>
 
-    <!-- RIGHT: Mathematical Animated Orbital HUD Sphere -->
+    <!-- RIGHT ORBITAL TELEMETRY INSTRUMENT: Centered at (792, 142), clean 40px right edge x=960 -->
     <g>
-      <!-- Outer static degree reticle -->
-      <circle cx="795" cy="138" r="104" fill="none" stroke="#1E293B" stroke-width="1" />
-      <line x1="890.0" y1="138.0" x2="899.0" y2="138.0" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.3" />
-      <line x1="892.5" y1="155.2" x2="897.4" y2="156.1" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="888.0" y1="171.9" x2="892.7" y2="173.6" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="877.3" y1="185.5" x2="885.1" y2="190.0" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.3" />
-      <line x1="870.8" y1="201.6" x2="874.7" y2="204.8" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="858.6" y1="213.8" x2="861.8" y2="217.7" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="842.5" y1="220.3" x2="847.0" y2="228.1" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.3" />
-      <line x1="828.9" y1="231.0" x2="830.6" y2="235.7" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="812.2" y1="235.5" x2="813.1" y2="240.4" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="795.0" y1="233.0" x2="795.0" y2="242.0" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.3" />
-      <line x1="777.8" y1="235.5" x2="776.9" y2="240.4" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="761.1" y1="231.0" x2="759.4" y2="235.7" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="747.5" y1="220.3" x2="743.0" y2="228.1" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.3" />
-      <line x1="731.4" y1="213.8" x2="728.2" y2="217.7" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="719.2" y1="201.6" x2="715.3" y2="204.8" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="712.7" y1="185.5" x2="704.9" y2="190.0" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.3" />
-      <line x1="702.0" y1="171.9" x2="697.3" y2="173.6" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="697.5" y1="155.2" x2="692.6" y2="156.1" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="700.0" y1="138.0" x2="691.0" y2="138.0" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.3" />
-      <line x1="697.5" y1="120.8" x2="692.6" y2="119.9" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="702.0" y1="104.1" x2="697.3" y2="102.4" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="712.7" y1="90.5" x2="704.9" y2="86.0" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.3" />
-      <line x1="719.2" y1="74.4" x2="715.3" y2="71.2" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="731.4" y1="62.2" x2="728.2" y2="58.3" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="747.5" y1="55.7" x2="743.0" y2="47.9" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.3" />
-      <line x1="761.1" y1="45.0" x2="759.4" y2="40.3" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="777.8" y1="40.5" x2="776.9" y2="35.6" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="795.0" y1="43.0" x2="795.0" y2="34.0" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.3" />
-      <line x1="812.2" y1="40.5" x2="813.1" y2="35.6" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="828.9" y1="45.0" x2="830.6" y2="40.3" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="842.5" y1="55.7" x2="847.0" y2="47.9" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.3" />
-      <line x1="858.6" y1="62.2" x2="861.8" y2="58.3" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="870.8" y1="74.4" x2="874.7" y2="71.2" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="877.3" y1="90.5" x2="885.1" y2="86.0" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.3" />
-      <line x1="888.0" y1="104.1" x2="892.7" y2="102.4" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
-      <line x1="892.5" y1="120.8" x2="897.4" y2="119.9" stroke="#1E293B" stroke-opacity="0.8" stroke-width="0.9" />
+      <!-- Outer Precision Azimuth Dial -->
+      <circle cx="792" cy="142" r="96" fill="none" stroke="#1B212C" stroke-width="1" />
+      <line x1="879.0" y1="142.0" x2="888.0" y2="142.0" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.2" />
+      <line x1="884.5" y1="151.7" x2="887.5" y2="152.0" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="883.0" y1="161.3" x2="885.9" y2="162.0" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="880.4" y1="170.7" x2="883.3" y2="171.7" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="877.0" y1="179.8" x2="879.7" y2="181.0" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="867.3" y1="185.5" x2="875.1" y2="190.0" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.2" />
+      <line x1="867.2" y1="196.7" x2="869.7" y2="198.4" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="861.1" y1="204.2" x2="863.3" y2="206.2" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="854.2" y1="211.1" x2="856.2" y2="213.3" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="846.7" y1="217.2" x2="848.4" y2="219.7" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="835.5" y1="217.3" x2="840.0" y2="225.1" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.2" />
+      <line x1="829.8" y1="227.0" x2="831.0" y2="229.7" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="820.7" y1="230.4" x2="821.7" y2="233.3" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="811.3" y1="233.0" x2="812.0" y2="235.9" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="801.7" y1="234.5" x2="802.0" y2="237.5" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="792.0" y1="229.0" x2="792.0" y2="238.0" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.2" />
+      <line x1="782.3" y1="234.5" x2="782.0" y2="237.5" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="772.7" y1="233.0" x2="772.0" y2="235.9" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="763.3" y1="230.4" x2="762.3" y2="233.3" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="754.2" y1="227.0" x2="753.0" y2="229.7" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="748.5" y1="217.3" x2="744.0" y2="225.1" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.2" />
+      <line x1="737.3" y1="217.2" x2="735.6" y2="219.7" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="729.8" y1="211.1" x2="727.8" y2="213.3" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="722.9" y1="204.2" x2="720.7" y2="206.2" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="716.8" y1="196.7" x2="714.3" y2="198.4" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="716.7" y1="185.5" x2="708.9" y2="190.0" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.2" />
+      <line x1="707.0" y1="179.8" x2="704.3" y2="181.0" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="703.6" y1="170.7" x2="700.7" y2="171.7" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="701.0" y1="161.3" x2="698.1" y2="162.0" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="699.5" y1="151.7" x2="696.5" y2="152.0" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="705.0" y1="142.0" x2="696.0" y2="142.0" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.2" />
+      <line x1="699.5" y1="132.3" x2="696.5" y2="132.0" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="701.0" y1="122.7" x2="698.1" y2="122.0" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="703.6" y1="113.3" x2="700.7" y2="112.3" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="707.0" y1="104.2" x2="704.3" y2="103.0" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="716.7" y1="98.5" x2="708.9" y2="94.0" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.2" />
+      <line x1="716.8" y1="87.3" x2="714.3" y2="85.6" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="722.9" y1="79.8" x2="720.7" y2="77.8" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="729.8" y1="72.9" x2="727.8" y2="70.7" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="737.3" y1="66.8" x2="735.6" y2="64.3" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="748.5" y1="66.7" x2="744.0" y2="58.9" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.2" />
+      <line x1="754.2" y1="57.0" x2="753.0" y2="54.3" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="763.3" y1="53.6" x2="762.3" y2="50.7" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="772.7" y1="51.0" x2="772.0" y2="48.1" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="782.3" y1="49.5" x2="782.0" y2="46.5" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="792.0" y1="55.0" x2="792.0" y2="46.0" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.2" />
+      <line x1="801.7" y1="49.5" x2="802.0" y2="46.5" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="811.3" y1="51.0" x2="812.0" y2="48.1" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="820.7" y1="53.6" x2="821.7" y2="50.7" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="829.8" y1="57.0" x2="831.0" y2="54.3" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="835.5" y1="66.7" x2="840.0" y2="58.9" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.2" />
+      <line x1="846.7" y1="66.8" x2="848.4" y2="64.3" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="854.2" y1="72.9" x2="856.2" y2="70.7" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="861.1" y1="79.8" x2="863.3" y2="77.8" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="867.2" y1="87.3" x2="869.7" y2="85.6" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="867.3" y1="98.5" x2="875.1" y2="94.0" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.2" />
+      <line x1="877.0" y1="104.2" x2="879.7" y2="103.0" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="880.4" y1="113.3" x2="883.3" y2="112.3" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="883.0" y1="122.7" x2="885.9" y2="122.0" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
+      <line x1="884.5" y1="132.3" x2="887.5" y2="132.0" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.8" />
 
-      <!-- Sweeping Radar Sector (rotating CW) -->
-      <g class="rot-fast">
-        <path d="M 795 138 L 795 46 A 92 92 0 0 1 860 73 Z" fill="url(#hud-dark-radar)" />
-        <line x1="795" y1="138" x2="795" y2="46" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1.2" />
+      <!-- Minimal White Radar Sweep -->
+      <g class="rot-scan">
+        <path d="M 792 142 L 792 56 A 86 86 0 0 1 852.8 81.2 Z" fill="url(#spx-dark-sweep)" />
+        <line x1="792" y1="142" x2="792" y2="56" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1" />
       </g>
 
-      <!-- Counter-rotating Segmented Tech Ring -->
+      <!-- Counter-rotating Segmented Telemetry Arc -->
       <g class="rot-med">
-        <circle cx="795" cy="138" r="82" fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.4" stroke-dasharray="28 16 8 16" />
-        <circle cx="877" cy="138" r="3.5" fill="#38BDF8" />
-        <circle cx="713" cy="138" r="2.8" fill="#818CF8" />
+        <circle cx="792" cy="142" r="74" fill="none" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1.1" stroke-dasharray="26 16 6 16" />
+        <circle cx="866" cy="142" r="2.8" fill="#FFFFFF" />
+        <circle cx="718" cy="142" r="2.2" fill="#7DD3FC" />
       </g>
 
-      <!-- 3D-Tilted Orbital Ellipses (Rotating Slowly) -->
+      <!-- Dual Inclined Orbital Trajectories -->
       <g class="rot-slow">
-        <ellipse cx="795" cy="138" rx="94" ry="34" transform="rotate(-28 795 138)" fill="none" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.2" />
-        <ellipse cx="795" cy="138" rx="94" ry="34" transform="rotate(-28 795 138)" fill="none" stroke="#38BDF8" stroke-width="1.5" class="stream" />
+        <ellipse cx="792" cy="142" rx="88" ry="29" transform="rotate(-26 792 142)" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1" />
+        <ellipse cx="792" cy="142" rx="88" ry="29" transform="rotate(-26 792 142)" fill="none" stroke="#7DD3FC" stroke-opacity="0.9" stroke-width="1.3" class="flow" />
 
-        <ellipse cx="795" cy="138" rx="94" ry="34" transform="rotate(32 795 138)" fill="none" stroke="#58A6FF" stroke-opacity="0.45" stroke-width="1.2" />
-        <ellipse cx="795" cy="138" rx="94" ry="34" transform="rotate(32 795 138)" fill="none" stroke="#3FB950" stroke-width="1.4" class="stream" />
+        <ellipse cx="792" cy="142" rx="88" ry="29" transform="rotate(34 792 142)" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" />
+        <ellipse cx="792" cy="142" rx="88" ry="29" transform="rotate(34 792 142)" fill="none" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="1.1" class="flow" />
 
-        <!-- Orbital Satellite Nodes -->
-        <circle cx="878" cy="94" r="4" fill="#38BDF8" />
-        <circle cx="712" cy="182" r="3.5" fill="#3FB950" />
+        <circle cx="871" cy="104" r="3.2" fill="#FFFFFF" />
+        <circle cx="713" cy="180" r="2.8" fill="#7DD3FC" />
       </g>
 
-      <!-- Crosshair Axes -->
-      <line x1="679" y1="138" x2="745" y2="138" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1" />
-      <line x1="845" y1="138" x2="911" y2="138" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1" />
-      <line x1="795" y1="24" x2="795" y2="88" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1" />
-      <line x1="795" y1="188" x2="795" y2="252" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1" />
+      <!-- Razor Crosshair Axes (strictly symmetric ±104px -> y=38..246) -->
+      <line x1="688" y1="142" x2="750" y2="142" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.9" />
+      <line x1="834" y1="142" x2="896" y2="142" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.9" />
+      <line x1="792" y1="38" x2="792" y2="100" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.9" />
+      <line x1="792" y1="184" x2="792" y2="246" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.9" />
 
-      <!-- Central Hex / Core Processor Node -->
-      <circle cx="795" cy="138" r="40" fill="#0B192C" stroke="#38BDF8" stroke-width="1.6" />
-      <circle cx="795" cy="138" r="32" fill="none" stroke="#818CF8" stroke-opacity="0.6" stroke-width="1" stroke-dasharray="4 4" />
-      <text x="795" y="135" text-anchor="middle" class="mono" font-size="13" font-weight="800" letter-spacing="1" fill="#F8FAFC">AI</text>
-      <text x="795" y="152" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" letter-spacing="1.2" fill="#38BDF8">CORE</text>
+      <!-- Central Core Telemetry Reticle -->
+      <circle cx="792" cy="142" r="34" fill="#000000" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" />
+      <circle cx="792" cy="142" r="27" fill="none" stroke="#7DD3FC" stroke-opacity="0.5" stroke-width="0.9" stroke-dasharray="3 4" />
+      <text x="792" y="141" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#FFFFFF">AI</text>
+      <text x="792" y="155" text-anchor="middle" class="mono" font-size="7.5" font-weight="600" letter-spacing="1.5" fill="#7DD3FC">ORBIT</text>
 
-      <!-- Minimal HUD Corner Micro-Labels -->
-      <text x="960" y="38" text-anchor="end" class="mono" font-size="9.5" fill="#64748B">ORBITAL // v2.6</text>
-      <text x="960" y="254" text-anchor="end" class="mono" font-size="9.5" fill="#38BDF8">LLMS · RAG · SAAS</text>
+      <!-- Symmetrically Anchored Right Edge Labels (x=960, top y=43 matches left MISSION ACTIVE, bottom y=244 matches bottom spec blocks!) -->
+      <text x="960" y="43" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1.2" fill="#667080">FLT // 2026.12</text>
+      <text x="960" y="244" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1.2" fill="#667080">NOMINAL</text>
     </g>
   </g>
 
-  <rect x="1" y="1" width="998" height="274" rx="16" fill="none" stroke="#212B3B" stroke-width="1.3" />
+  <rect x="1" y="1" width="998" height="282" rx="6" fill="none" stroke="#262C36" stroke-width="1.2" />
 </svg>
