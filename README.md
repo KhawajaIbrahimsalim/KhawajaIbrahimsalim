@@ -1,30 +1,28 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hud-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hud-light.svg" />
+    <img src="./assets/hud-dark.svg" width="100%" alt="Khawaja Ibrahim Salim — AI Systems Architect building Coventis AI" />
+  </picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hud-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hud-light.svg" />
-  <img src="./assets/hud-dark.svg" width="100%" alt="Khawaja Ibrahim Salim — AI Systems Architect building Coventis AI" />
-</picture>
+<p align="center">
+  <a href="https://coventisai.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=E2E8F0&center=true&vCenter=true&width=780&height=28&lines=MISSION+%2F%2F+COVENTIS+AI+%E2%80%94+DETERMINISTIC+LEGAL+CONTRACT+INTELLIGENCE;SYSTEMS+%2F%2F+DOMAIN-ADAPTED+LLMS+%26+FIRST-PRINCIPLES+RAG+PIPELINES;RUNTIME+%2F%2F+AUTONOMOUS+AGENT+WORKFLOWS+%26+PRODUCTION+AI+SAAS" alt="Mission telemetry typing animation" /></a>
+</p>
 
-<br />
+<p align="center">
+  <a href="https://coventisai.com"><img src="https://img.shields.io/badge/COVENTIS%20AI-COVENTISAI.COM-0284C7?style=for-the-badge&labelColor=05070C" alt="Coventis AI" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/khawajaibrahimsalim1/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-161B22?style=for-the-badge&labelColor=05070C" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://x.com/ibrahimsalim_1"><img src="https://img.shields.io/badge/%20-@IBRAHIMSALIM__1-161B22?style=for-the-badge&logo=x&logoColor=FFFFFF&labelColor=05070C" alt="X" /></a>&nbsp;
+  <a href="https://www.instagram.com/khawajaibrahimsalim1/"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-161B22?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=05070C" alt="Instagram" /></a>
+</p>
 
-<a href="https://coventisai.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=E2E8F0&center=true&vCenter=true&width=780&height=28&lines=MISSION+%2F%2F+COVENTIS+AI+%E2%80%94+DETERMINISTIC+LEGAL+CONTRACT+INTELLIGENCE;SYSTEMS+%2F%2F+DOMAIN-ADAPTED+LLMS+%26+FIRST-PRINCIPLES+RAG+PIPELINES;RUNTIME+%2F%2F+AUTONOMOUS+AGENT+WORKFLOWS+%26+PRODUCTION+AI+SAAS" alt="Mission telemetry typing animation" /></a>
-
-<br />
-
-<a href="https://coventisai.com"><img src="https://img.shields.io/badge/COVENTIS%20AI-COVENTISAI.COM-0284C7?style=for-the-badge&labelColor=05070C" alt="Coventis AI" /></a>&nbsp;
-<a href="https://www.linkedin.com/in/khawajaibrahimsalim1/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-161B22?style=for-the-badge&labelColor=05070C" alt="LinkedIn" /></a>&nbsp;
-<a href="https://x.com/ibrahimsalim_1"><img src="https://img.shields.io/badge/%20-@IBRAHIMSALIM__1-161B22?style=for-the-badge&logo=x&logoColor=FFFFFF&labelColor=05070C" alt="X" /></a>&nbsp;
-<a href="https://www.instagram.com/khawajaibrahimsalim1/"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-161B22?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=05070C" alt="Instagram" /></a>
-
-<br /><br />
-
-<img src="https://img.shields.io/github/followers/KhawajaIbrahimsalim?style=flat-square&label=FOLLOWERS&color=0284C7&labelColor=05070C" alt="GitHub Followers" />&nbsp;
-<img src="https://img.shields.io/github/stars/KhawajaIbrahimsalim?affiliations=OWNER&style=flat-square&label=STARS&color=0284C7&labelColor=05070C" alt="Total Stars" />&nbsp;
-<img src="https://img.shields.io/badge/OPEN%20SOURCE-ACTIVE-238636?style=flat-square&logo=github&logoColor=FFFFFF&labelColor=05070C" alt="Open Source Active" />&nbsp;
-<img src="https://img.shields.io/badge/PRs-WELCOME-161B22?style=flat-square&logo=git&logoColor=7DD3FC&labelColor=05070C" alt="PRs Welcome" />
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/github/followers/KhawajaIbrahimsalim?style=flat-square&label=FOLLOWERS&color=0284C7&labelColor=05070C" alt="GitHub Followers" />&nbsp;
+  <img src="https://img.shields.io/github/stars/KhawajaIbrahimsalim?affiliations=OWNER&style=flat-square&label=STARS&color=0284C7&labelColor=05070C" alt="Total Stars" />&nbsp;
+  <img src="https://img.shields.io/badge/OPEN%20SOURCE-ACTIVE-238636?style=flat-square&logo=github&logoColor=FFFFFF&labelColor=05070C" alt="Open Source Active" />&nbsp;
+  <img src="https://img.shields.io/badge/PRs-WELCOME-161B22?style=flat-square&logo=git&logoColor=7DD3FC&labelColor=05070C" alt="PRs Welcome" />
+</p>
 
 ---
 
@@ -182,7 +180,11 @@ flowchart TD
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KhawajaIbrahimsalim&theme=github_dark" /><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KhawajaIbrahimsalim&theme=default" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KhawajaIbrahimsalim&theme=github_dark" width="49%" alt="Repos per Language" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KhawajaIbrahimsalim&theme=github_dark&utcOffset=5" /><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KhawajaIbrahimsalim&theme=default&utcOffset=5" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KhawajaIbrahimsalim&theme=github_dark&utcOffset=5" width="49%" alt="Commit Telemetry UTC+5" /></picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KhawajaIbrahimsalim&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KhawajaIbrahimsalim&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KhawajaIbrahimsalim&theme=github_dark" width="100%" alt="GitHub Contribution Momentum" />
+  </picture>
 </p>
 
 <div align="center">
