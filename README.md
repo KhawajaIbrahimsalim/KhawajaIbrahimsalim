@@ -6,7 +6,7 @@
   <img src="./assets/hud-dark.svg" width="100%" alt="Khawaja Ibrahim Salim — AI Systems Architect & Builder of Coventis AI" />
 </picture>
 
-<a href="https://coventisai.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=680&height=32&lines=Shipping+Coventis+AI+%E2%80%94+Deterministic+Legal+Contract+Intelligence;Fine-Tuning+Open-Weight+LLMs+%26+First-Principles+RAG+Engines;Architecting+Autonomous+Agent+Workflows+%26+Production+SaaS" alt="Typing animation" /></a>
+<a href="https://coventisai.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=780&height=32&lines=Shipping+Coventis+AI+%E2%80%94+Deterministic+Legal+Contract+Intelligence;Fine-Tuning+Open-Weight+LLMs+%26+First-Principles+RAG+Engines;Architecting+Autonomous+Agent+Workflows+%26+Production+SaaS" alt="Typing animation" /></a>
 
 <p align="center">
   <a href="https://coventisai.com"><img src="https://img.shields.io/badge/COVENTIS%20AI-coventisai.com-0284C7?style=for-the-badge&labelColor=0D1117" alt="Coventis AI" /></a>&nbsp;
