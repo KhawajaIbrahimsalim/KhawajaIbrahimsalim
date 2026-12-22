@@ -1,6 +1,10 @@
 <div align="center">
 
-# Khawaja Ibrahim Salim
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117%2C50:161B22%2C100:1F6FEB&height=210&section=header&text=Khawaja%20Ibrahim%20Salim&fontSize=42&fontColor=F0F6FC&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Building%20Coventis%20AI&descSize=18&descAlignY=58&animation=fadeIn" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0969DA%2C50:1F6FEB%2C100:58A6FF&height=210&section=header&text=Khawaja%20Ibrahim%20Salim&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Building%20Coventis%20AI&descSize=18&descAlignY=58&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=210&section=header&text=Khawaja%20Ibrahim%20Salim&fontSize=42&fontColor=F0F6FC&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Building%20Coventis%20AI&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Khawaja Ibrahim Salim" />
+</picture>
 
 <a href="https://coventisai.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&height=34&lines=AI+Engineer+%C2%B7+Building+Coventis+AI;LLM+Fine-Tuning+%26+From-Scratch+RAG;Agentic+Workflows+%26+Production+AI+SaaS" alt="Typing SVG" /></a>
 
@@ -136,6 +140,14 @@ flowchart TD
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KhawajaIbrahimsalim&theme=github_dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KhawajaIbrahimsalim&theme=default" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KhawajaIbrahimsalim&theme=github_dark" width="100%" alt="GitHub Contribution Activity" />
+</picture>
+
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB%2C50:161B22%2C100:0D1117&height=100&section=footer" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF%2C50:1F6FEB%2C100:0969DA&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,50:161B22,100:0D1117&height=100&section=footer" width="100%" alt="Footer Wave" />
 </picture>
 
 </div>
